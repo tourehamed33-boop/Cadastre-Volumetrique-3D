@@ -1,0 +1,10 @@
+[general]
+name=IS-CADASTRE
+description=Plugin cadastral avec fiche cadastrale, statistiques et informations fiscales
+version=1.0
+qgisMinimumVersion=3.28
+author=TOURE HAMED
+email=iscadastre@local
+about=Plugin IS-CADASTRE pour la gestion cadastrale et fiscale
+category=Plugins
+icon=icon.png
